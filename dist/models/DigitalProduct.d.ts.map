@@ -1,0 +1,1 @@
+{"version":3,"file":"DigitalProduct.d.ts","sourceRoot":"","sources":["../../src/models/DigitalProduct.ts"],"names":[],"mappings":"AAAA,OAAO,OAAO,MAAM,cAAc,CAAC;AAWnC,qBAAa,cAAe,SAAQ,OAAO;IACvC,QAAQ,EAAE,MAAM,CAAC;IAEjB,YAAY,IAAI,EAAE,MAAM,EAAE,KAAK,EAAE,MAAM,EAAC,GAAG,EAAE,MAAM,EAAE,QAAQ,EAAE,MAAM,EAGpE;IAEA,eAAe,IAAI,MAAM,CAEzB;IACD,IAAI,QAAQ,IAAI,MAAM,CAEzB;CAEA"}

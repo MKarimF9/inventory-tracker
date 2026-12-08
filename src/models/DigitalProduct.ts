@@ -9,7 +9,7 @@ import Product from "./Product.js";
 
 
 
-class DigitalProduct extends Product {
+export class DigitalProduct extends Product {
     fileSize: number;
 
     constructor(name: string, price: number,sku: string, fileSize: number) {
@@ -20,8 +20,8 @@ class DigitalProduct extends Product {
      getPriceWithTax(): number {
         return  this.price 
     }
-    getFileSize(): string {
-        return `${this.fileSize} m.b`;
+    get FileSize(): string {
+        return `${this.fileSize} MB`;
 }
 
 }

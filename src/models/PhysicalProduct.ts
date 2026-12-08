@@ -9,7 +9,7 @@ import Product from './Product.js'
 
 
 const TAX_RATE = 0.10
-class PhysicalProduct extends Product {
+export class PhysicalProduct extends Product {
     weight : number;
 
     constructor(name: string, price: number, weight: number = 0, sku: string){
@@ -18,11 +18,11 @@ class PhysicalProduct extends Product {
     }
 
     getPriceWithTax(): number {
-        return   product.price * (1 + TAX_RATE)
+        return   this.price * (1 + TAX_RATE)
     }
 
-    getWeight(): string {
-        return `${this.weight} k.g`;
+    get Weight(): string {
+        return `${this.weight} kg`;
 }
 
 }
